@@ -1,0 +1,41 @@
+
+/* Library Theme Styles */
+body {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.88), rgba(240,249,255,0.82)),
+    url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1500&q=80'); /* Books background */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.library-books-bg {
+  background-image: url('https://cdn.pixabay.com/photo/2016/11/29/09/32/books-1868068_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+
+.bg-white.p-4.rounded.shadow.transition:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.highlight {
+  background-color: #ffe082;
+  font-weight: bold;
+  color: #795548;
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+/* Decorative book shelf for sections */
+.book-shelf {
+  background: url('https://cdn.pixabay.com/photo/2014/09/20/13/52/books-452772_1280.jpg') center/cover no-repeat;
+  min-height: 120px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
